@@ -1,8 +1,8 @@
 {
-    "format_version": "1.16.100",
+    "format_version": "1.21.30",
     "minecraft:texture_set": {
         "color": "lit_pumpkin_side",
-        "metalness_emissive_roughness": "lit_pumpkin_side_mer",
+        "metalness_emissive_roughness_subsurface": "lit_pumpkin_side_mers",
         "heightmap": "lit_pumpkin_side_heightmap"
     }
 }

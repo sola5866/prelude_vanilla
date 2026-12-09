@@ -206,13 +206,15 @@ v26.6.1
 形式:
 
 ```text
-<addon_name>_<version>.mcpack
+<artifact_name>_<version>.mcpack
 ```
+
+通常は `artifact_name` に Addon 名をそのまま使用する。ただし `Prelude_Vanilla_Main` は配布時に `Main` を付与せず `Prelude_Vanilla` とする。
 
 例:
 
 ```text
-Prelude_Vanilla_Main_26.6.1.mcpack
+Prelude_Vanilla_26.6.1.mcpack
 Prelude_Vanilla_Clear_Water_26.6.1.mcpack
 ```
 
@@ -227,7 +229,7 @@ Prelude Vanilla はリポジトリ単位でリリースする。
 例:
 
 ```text
-Prelude_Vanilla_Main_26.6.1.mcpack
+Prelude_Vanilla_26.6.1.mcpack
 Prelude_Vanilla_Clear_Water_26.6.1.mcpack
 Prelude_Vanilla_Glowing_Ores_26.6.1.mcpack
 ```

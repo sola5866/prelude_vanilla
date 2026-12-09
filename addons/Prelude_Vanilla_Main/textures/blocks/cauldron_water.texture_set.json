@@ -1,8 +1,8 @@
 {
-    "format_version": "1.16.100",
+    "format_version": "1.21.30",
     "minecraft:texture_set": {
         "color": "cauldron_water",
-        "metalness_emissive_roughness": "cauldron_water_mer",
+        "metalness_emissive_roughness_subsurface": "cauldron_water_mers",
         "normal": "cauldron_water_normal"
     }
 }

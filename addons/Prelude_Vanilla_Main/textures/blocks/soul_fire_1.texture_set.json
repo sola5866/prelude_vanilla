@@ -1,8 +1,8 @@
 {
-    "format_version": "1.16.100",
+    "format_version": "1.21.30",
     "minecraft:texture_set": {
         "color": "soul_fire_1",
-        "metalness_emissive_roughness": "soul_fire_1_mer",
+        "metalness_emissive_roughness_subsurface": "soul_fire_1_mers",
         "heightmap": "soul_fire_1_heightmap"
     }
 }
