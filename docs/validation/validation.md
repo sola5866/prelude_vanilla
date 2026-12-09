@@ -117,7 +117,7 @@ Workspace を対象とする。
 * リリース前チェック
 * 配布成果物の整合性確認
 
-現在は未実装とする。
+現在は `artifact_name_collision` を実装済みとし、その他の項目は将来拡張とする。
 
 ---
 
@@ -290,6 +290,14 @@ manifest.json の UUID が重複していないこと。
 
 ---
 
+### workspace_name_unique
+
+責務:
+
+Workspace 名（`build/workspaces/<addon_name>`）が大小文字を無視して衝突しないこと。
+
+---
+
 ## Addon Rule
 
 ### manifest_exists
@@ -400,6 +408,16 @@ Artifact 名が命名規則に従うこと。
 Prelude_Vanilla_26.6.1.mcpack
 Prelude_Vanilla_Clear_Water_26.6.1.mcpack
 ```
+
+---
+
+## Release Rule
+
+### artifact_name_collision
+
+責務:
+
+Version を含む成果物名が大小文字を無視して衝突しないこと。
 
 ---
 
